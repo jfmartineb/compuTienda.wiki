@@ -7,6 +7,6 @@ En este repositorio se encontrará el código realizado para la tienda de comput
 
 ## Wikis
 - [Guía de instalación](https://github.com/jfmartineb/compuTienda/wiki/Gu%C3%ADa-de-instalaci%C3%B3n)
-- Arquitectura
+- [Arquitectura](https://github.com/jfmartineb/compuTienda/wiki/Arquitectura)
 - Guías de programación
 - Funcionalidades interesantes

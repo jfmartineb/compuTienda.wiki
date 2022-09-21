@@ -1,5 +1,9 @@
 Para poder trabajar en este proyecto hay que leer este documento enteramente. En este se encontrarán las normas que hay que seguir en cada una de las secciones del modelo MVC. Todas las recomendaciones dadas en esta guía son sacadas del libro Practical Laravel de Daniel Correa y Paola Vallejo.
 
+##General
+- Cuando se desea sacar la información de los modelos se usa utilizando los getters y los setters.
+- Cuando se termine de programar se debe hacer el /vendor/bin/pint
+
 ## Modelos
 Lo más importante de los modelos es que no se va a seguir con lo que se hace tradicionalmente en Laravel, que es dejar los archivos vacíos, sino que:
 - Para empezar se deben especificar en modo de comentario que atributos tiene el objeto.

@@ -2,7 +2,6 @@ Para poder trabajar en este proyecto hay que leer este documento enteramente. En
 
 ## General
 - Cuando se desea sacar la información de los modelos se usa utilizando los getters y los setters.
-- Cuando se termine de programar se debe hacer el /vendor/bin/pint
 
 ## Modelos
 Lo más importante de los modelos es que no se va a seguir con lo que se hace tradicionalmente en Laravel, que es dejar los archivos vacíos, sino que:

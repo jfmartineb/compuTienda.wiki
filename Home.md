@@ -4,7 +4,7 @@
 ## Acerca del trabajo:
 En este repositorio se encontrará el código realizado para la tienda de computadores CompuTienda, el cual se identifica con el logo de abajo
 
-![image](https://user-images.githubusercontent.com/69642154/191554444-936d8d47-471e-439e-96b9-cf3e4e153cd8.png)
+![image](https://user-images.githubusercontent.com/69642154/202358522-e32bec8e-867d-41a0-b9cf-0f7af9d462f5.png)
 
 
 
